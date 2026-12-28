@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+body {
+  @apply bg-neutral-950 text-sm text-neutral-200;
+}
+button {
+  @apply cursor-pointer disabled:cursor-default disabled:opacity-40;
+}
+.btn {
+  @apply inline-flex items-center gap-1 rounded-md border border-neutral-700 px-2 py-1 hover:bg-neutral-800;
+}
+.btn-primary {
+  @apply border-violet-500 bg-violet-600 text-white hover:bg-violet-500;
+}
+.field {
+  @apply w-full rounded-md border border-neutral-700 bg-neutral-900 px-2 py-1.5 outline-none focus:border-violet-500;
+}

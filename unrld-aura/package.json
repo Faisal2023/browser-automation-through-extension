@@ -1,0 +1,19 @@
+{
+  "name": "unrld-aura",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "dev": "pnpm --filter @unrld-aura/extension dev",
+    "build": "pnpm --filter @unrld-aura/extension build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "vitest run",
+    "test:e2e": "node e2e/run.mjs"
+  },
+  "devDependencies": {
+    "happy-dom": "^21.0.4",
+    "playwright": "^1.66.1",
+    "vitest": "^5.1.2"
+  }
+}

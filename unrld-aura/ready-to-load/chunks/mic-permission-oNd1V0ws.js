@@ -1,0 +1,1 @@
+import"./_virtual_wxt-html-plugins-BnyTyFZV.js";var e=document.getElementById(`status`);navigator.mediaDevices.getUserMedia({audio:!0}).then(t=>{t.getTracks().forEach(e=>e.stop()),e.textContent=`Microphone allowed. Close this tab and hold the mic button in AURA.`}).catch(()=>{e.textContent=`Microphone blocked. Allow it from the icon in the address bar, then reload.`});
